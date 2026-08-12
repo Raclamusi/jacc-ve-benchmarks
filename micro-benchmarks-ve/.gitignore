@@ -1,0 +1,5 @@
+/benchmark
+/bench_*
+*.L
+*.o
+*.s
