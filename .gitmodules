@@ -1,0 +1,19 @@
+[submodule "jacc-nbody"]
+	path = jacc-nbody
+	url = https://github.com/Raclamusi/jacc-nbody.git
+[submodule "nbody"]
+	path = nbody
+	url = https://github.com/ymiki-repo/nbody.git
+[submodule "nbody-amdgpu"]
+	path = nbody-amdgpu
+	url = https://github.com/keichi/nbody.git
+	branch = hip-amdgpu
+[submodule "JACC-applications"]
+	path = JACC-applications
+	url = https://github.com/Raclamusi/JACC-applications.git
+[submodule "BabelStream"]
+	path = BabelStream
+	url = https://github.com/UoB-HPC/BabelStream.git
+[submodule "miniBUDE"]
+	path = miniBUDE
+	url = https://github.com/UoB-HPC/miniBUDE.git

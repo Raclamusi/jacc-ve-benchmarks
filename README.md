@@ -3,14 +3,7 @@
 ## Get source codes
 
 ```sh
-git clone https://github.com/Raclamusi/jacc-ve-benchmarks.git
-cd jacc-ve-benchmarks
-git clone https://github.com/Raclamusi/jacc-nbody.git
-git clone --recurse-submodules https://github.com/ymiki-repo/nbody.git
-git clone --recurse-submodules --branch hip-amdgpu https://github.com/keichi/nbody.git nbody-amdgpu
-git clone https://github.com/Raclamusi/JACC-applications.git
-git clone https://github.com/UoB-HPC/BabelStream.git
-git clone https://github.com/UoB-HPC/miniBUDE.git
+git clone --recurse-submodules https://github.com/Raclamusi/jacc-ve-benchmarks.git
 ```
 
 ## Requirements
