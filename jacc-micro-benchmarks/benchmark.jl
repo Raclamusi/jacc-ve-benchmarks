@@ -1,6 +1,6 @@
 # Reference: https://github.com/pedrovalerolara/JACC-Test-Codes/blob/2231bb261c4c8fbb45e061327646352c9844a628/src/JACCTestCodes.jl
 
-ENV["VE_CONTEXT_MODE"] = "SCALAR"
+ENV["JULIA_VE_CONTEXT_MODE"] = "SCALAR"
 using JACC
 JACC.@init_backend
 
